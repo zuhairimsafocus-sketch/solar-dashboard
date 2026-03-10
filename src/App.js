@@ -217,9 +217,9 @@ export default function SolarDashboard() {
   const [dailyTarget, setDailyTarget] = useState(30000);
   const [monthlyTarget, setMonthlyTarget] = useState(900000);
   const [cumulativeTarget, setCumulativeTarget] = useState(2500000);
-  const [costActual, setCostActual] = useState(12500);
+  const [costActual] = useState(12500);
   const [costTarget, setCostTarget] = useState(15000);
-  const [profitActual, setProfitActual] = useState(8200);
+  const [profitActual] = useState(8200);
   const [profitTarget, setProfitTarget] = useState(10000);
   const [yieldChartFilter, setYieldChartFilter] = useState("daily");
   const [gaugeFilter, setGaugeFilter] = useState("cost");
